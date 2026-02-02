@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Биткоин и Бизнес</title>
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: radial-gradient(circle at top, #0b1225, #050816);
+    color: #e5e7eb;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+/* ===== СЛАЙД ===== */
+.slide {
+    min-height: 100vh;
+    padding: 100px 10%;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    overflow: hidden;
+}
+
+/* ПОДСВЕТКА ФОНА */
+.slide::before {
+    content: "";
+    position: absolute;
+    inset: -30%;
+    background: radial-gradient(circle, rgba(56,189,248,0.15), transparent 60%);
+    animation: bgMove 10s infinite alternate;
+}
+
+@keyframes bgMove {
+    from { transform: translate(-15%, -15%); }
+    to { transform: translate(15%, 15%); }
+}
+
+/* ===== АНИМАЦИИ ВХОДА ===== */
+.from-left { animation: fromLeft 1.4s ease both; }
+.from-right { animation: fromRight 1.4s ease both; }
+.from-top { animation: fromTop 1.4s ease both; }
+.from-bottom { animation: fromBottom 1.4s ease both; }
+
+@keyframes fromLeft {
+    from { opacity: 0; transform: translateX(-120px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes fromRight {
+    from { opacity: 0; transform: translateX(120px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes fromTop {
+    from { opacity: 0; transform: translateY(-120px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fromBottom {
+    from { opacity: 0; transform: translateY(120px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== ТЕКСТ ===== */
+h1 {
+    font-size: 60px;
+    margin-bottom: 30px;
+    background: linear-gradient(90deg, #fbbf24, #22c55e, #38bdf8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 0 30px rgba(56,189,248,0.6));
+}
+
+h2 {
+    font-size: 44px;
+    margin-bottom: 25px;
+    color: #fbbf24;
+    text-shadow: 0 0 25px rgba(251,191,36,0.7);
+}
+
+p, ul {
+    font-size: 21px;
+    line-height: 1.9;
+    max-width: 950px;
+}
+
+/* ===== КАРТОЧКИ ===== */
+.card {
+    margin-top: 40px;
+    padding: 45px;
+    border-radius: 30px;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.12);
+    backdrop-filter: blur(16px);
+    box-shadow: 0 0 60px rgba(56,189,248,0.35);
+}
+
+/* ===== ДИАГРАММЫ ===== */
+.chart {
+    margin-top: 50px;
+    max-width: 900px;
+}
+
+.bar {
+    margin: 28px 0;
+}
+
+.label {
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.line {
+    height: 38px;
+    border-radius: 20px;
+    padding-left: 18px;
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+    color: #020617;
+    background: linear-gradient(90deg, #22c55e, #84cc16);
+    box-shadow: 0 0 35px rgba(34,197,94,0.7);
+    animation: grow 2.5s ease;
+}
+
+.down {
+    background: linear-gradient(90deg, #ef4444, #f97316);
+    box-shadow: 0 0 35px rgba(239,68,68,0.7);
+}
+
+@keyframes grow {
+    from { width: 0; }
+}
+
+li {
+    margin-bottom: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- СЛАЙД 1 -->
+<section class="slide">
+<h1 class="from-left">Биткоин. Бизнес. Система.</h1>
+<p class="from-bottom">
+Это не про быстрые деньги.  
+Это про взрослое мышление, стратегию и построение капитала,
+который превращается в бизнес и активы.
+</p>
+</section>
+
+<!-- СЛАЙД 2 -->
+<section class="slide">
+<h2 class="from-top">Биткоин — старт капитала</h2>
+<p class="from-right">
+Биткоин проходит через циклы. Те, кто понимают рынок,
+используют падения как возможность, а рост — как этап фиксации.
+</p>
+
+<div class="chart from-bottom">
+    <div class="bar">
+        <div class="label">2018 — спад</div>
+        <div class="line down" style="width:35%">−70%</div>
+    </div>
+    <div class="bar">
+        <div class="label">2019 — восстановление</div>
+        <div class="line" style="width:45%">+40%</div>
+    </div>
+    <div class="bar">
+        <div class="label">2020 — рост</div>
+        <div class="line" style="width:60%">+60%</div>
+    </div>
+    <div class="bar">
+        <div class="label">2021 — пик</div>
+        <div class="line" style="width:90%">+300%</div>
+    </div>
+</div>
+</section>
+
+<!-- СЛАЙД 3 -->
+<section class="slide">
+<h2 class="from-left">Переход к бизнесу</h2>
+
+<div class="card from-right">
+<p>
+Когда капитал сформирован, начинается настоящий этап —
+создание бизнеса, который приносит стабильный доход.
+</p>
+<ul>
+<li>Автосалоны</li>
+<li>Магазины</li>
+<li>Сервисы</li>
+<li>Коммерческая недвижимость</li>
+</ul>
+</div>
+</section>
+
+<!-- СЛАЙД 4 -->
+<section class="slide">
+<h2 class="from-top">Рост бизнеса</h2>
+
+<div class="chart from-bottom">
+    <div class="bar">
+        <div class="label">Запуск</div>
+        <div class="line" style="width:55%">Идея</div>
+    </div>
+    <div class="bar">
+        <div class="label">Развитие</div>
+        <div class="line" style="width:75%">Продажи</div>
+    </div>
+    <div class="bar">
+        <div class="label">Масштабирование</div>
+        <div class="line" style="width:90%">Прибыль</div>
+    </div>
+</div>
+</section>
+
+<!-- СЛАЙД 5 -->
+<section class="slide">
+<h2 class="from-left">Финальная цель</h2>
+
+<div class="card from-bottom">
+<p>
+Создать систему активов, которые работают годами:
+бизнесы, команды, процессы и инвестиции,
+которые не зависят от одного источника дохода.
+</p>
+</div>
+</section>
+
+</body>
+</html>
